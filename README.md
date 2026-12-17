@@ -12,6 +12,8 @@ Instead of chasing modern photorealism, this project embraces the nostalgic, sur
 ![Generated Sample 2](assets/img_1.png)
 ![Generated Sample 3](assets/img_2.png)
 ![Generated Sample 4](assets/img_3.png)
+![Generated Sample 5](assets/img_4.png)
+![Generated Sample 6](assets/img_5.png)
 
 
 ---
