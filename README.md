@@ -1,4 +1,4 @@
-# Retro DCGAN (STL-10) 🎨🐾🚗
+# Retro DCGAN (STL-10) 🎨
 
 A pure PyTorch implementation of a **Deep Convolutional Generative Adversarial Network (DCGAN)** trained from scratch on the **STL-10 (`96×96`)** dataset.
 
