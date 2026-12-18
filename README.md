@@ -8,12 +8,13 @@ Instead of chasing modern photorealism, this project embraces the nostalgic, sur
 
 ## ✨ Sample Generations
 
-![Generated Sample 1](assets/img_0.png)
-![Generated Sample 2](assets/img_1.png)
-![Generated Sample 3](assets/img_2.png)
+![Generated Sample 1](assets/img.png)
+![Generated Sample 2](assets/img1.png)
+![Generated Sample 3](assets/img2.png)
 ![Generated Sample 4](assets/img_3.png)
 ![Generated Sample 5](assets/img_4.png)
 ![Generated Sample 6](assets/img_5.png)
+![Generated Sample 7](assets/img3.png)
 
 
 ---
