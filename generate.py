@@ -42,5 +42,5 @@ with torch.no_grad():
     prediction = prediction.squeeze(0)
 
 image = F.to_pil_image(prediction)
-image.save(f"img.png")
+image.save("img.png")
 image.show()
